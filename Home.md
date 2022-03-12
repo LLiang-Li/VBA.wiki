@@ -13,6 +13,7 @@ We should type proper content in GUI. The `Excel_1.xlsx` is all content in C _th
 
 **During doing it, The Excel.xls must be opened, or a error will occcur!**
 
-
+# Restore Excel Appearance
+Sometime we help when we open a excel file, the zoom is 100% and the cell `A1` is selected in defferent sheets. The tool help solve it when we run it before closing the excel.
 
 
